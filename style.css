@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, "Liberation Sans", Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #000;
+  background: #fff;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 24px 20px 40px;
+}
+h1 { font-size: 1.7em; margin: 0 0 4px; }
+h2 { font-size: 1.25em; margin: 32px 0 8px; border-bottom: 1px solid #000; padding-bottom: 4px; }
+h3 { font-size: 1.05em; margin: 18px 0 2px; }
+.tagline { margin: 0 0 12px; }
+.meta { margin: 0 0 6px; font-style: italic; }
+nav a { margin-right: 14px; white-space: nowrap; }
+a { color: #000; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #000; padding: 6px 8px; text-align: left; vertical-align: top; }
+td:first-child { white-space: nowrap; }
+footer { margin-top: 40px; font-size: 0.9em; }
+@media (max-width: 560px) { td:first-child { white-space: normal; } }
