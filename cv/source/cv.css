@@ -1,0 +1,36 @@
+@page { size: Letter; margin: 0; }
+:root { --ink: #1d2430; --muted: #5b6573; --accent: #1f5f8b; --tint: #eef3f8; --rule: #d6dde6; }
+* { box-sizing: border-box; }
+html { font-family: "Inter", "Liberation Sans", Arial, sans-serif; font-size: 8.7pt; color: var(--ink); line-height: 1.34; }
+body { margin: 0; }
+a { color: var(--accent); text-decoration: none; }
+.masthead { background: var(--ink); color: #fff; padding: 0.36in 0.55in 0.26in; display: flex; justify-content: space-between; align-items: flex-end; gap: 0.25in; }
+.masthead h1 { margin: 0; white-space: nowrap; font-size: 22pt; font-weight: 700; letter-spacing: -0.3pt; }
+.masthead .role { margin: 0.06in 0 0; color: #b9c7d6; font-size: 9.6pt; max-width: 3.9in; }
+.contact { list-style: none; margin: 0; padding: 0; text-align: right; font-size: 8.4pt; line-height: 1.55; }
+.contact a { color: #fff; }
+.layout { display: table; table-layout: fixed; width: 100%; padding: 0.24in 0.55in 0.2in; border-spacing: 0; }
+main, aside { display: table-cell; vertical-align: top; }
+aside { width: 2.05in; padding-left: 0.28in; }
+@page :nth(n+2) { margin-top: 0.45in; margin-bottom: 0.35in; }
+h2 { font-size: 8.4pt; text-transform: uppercase; letter-spacing: 1.4pt; color: var(--accent); margin: 0 0 0.08in; padding-bottom: 0.04in; border-bottom: 1.2pt solid var(--accent); }
+section { margin-bottom: 0.16in; }
+h3 { font-size: 9.8pt; margin: 0; font-weight: 600; }
+h4 { margin: 0.08in 0 0.03in; font-size: 7.8pt; text-transform: uppercase; letter-spacing: 0.8pt; color: var(--muted); font-weight: 600; }
+p { margin: 0.03in 0; }
+ul { margin: 0.03in 0 0; padding-left: 0.16in; }
+li { margin-bottom: 0.02in; }
+.entry { margin-bottom: 0.1in; break-inside: avoid; }
+.entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 0.15in; }
+.date { color: var(--muted); font-size: 8.3pt; white-space: nowrap; }
+.where { color: var(--muted); margin: 0; font-size: 8.6pt; }
+.tags { color: var(--muted); font-size: 8pt; margin-top: 0.02in; }
+.more { font-size: 8.6pt; color: var(--muted); }
+aside section { background: var(--tint); padding: 0.09in 0.11in; border-radius: 4pt; margin-bottom: 0.1in; }
+aside h2 { border-bottom-color: var(--rule); }
+aside p { font-size: 8.6pt; }
+.edu { margin-bottom: 0.08in; }
+.edu h3 { font-size: 9.2pt; }
+.hl { font-weight: 600; color: var(--accent); }
+.chips { display: flex; flex-wrap: wrap; gap: 0.03in; margin: 0; }
+.chips span { background: #fff; border: 0.6pt solid var(--rule); border-radius: 8pt; padding: 0.012in 0.06in; font-size: 7.8pt; }
