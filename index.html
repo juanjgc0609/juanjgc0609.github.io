@@ -4,119 +4,321 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Juan José Gordillo Córdoba</title>
-<meta name="description" content="Software Systems Engineering (Universidad Icesi) and Mathematics (Universidad del Valle) student. Machine learning, optimization and inverse problems.">
+<meta name="description" content="Software Systems Engineering and Mathematics student working on machine learning, optimization and inverse problems.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Juan José Gordillo Córdoba">
+<meta property="og:description" content="Machine learning, optimization and inverse problems.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
+<script>
+  (function () {
+    var saved = localStorage.getItem("theme");
+    if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+  })();
+</script>
+<script src="script.js" defer></script>
 </head>
 <body>
-<header>
-  <h1>Juan José Gordillo Córdoba</h1>
-  <p class="tagline">Software Systems Engineering (Universidad Icesi) and Mathematics (Universidad del Valle) student. Cali, Colombia.</p>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#coursework">Coursework</a>
-    <a href="#experience">Experience</a>
-    <a href="#projects">Projects</a>
-    <a href="#awards">Awards</a>
-    <a href="cv/CV_Juan_Jose_Gordillo_Cordoba.pdf">CV (PDF)</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top" aria-label="Home">JJ<span>G</span></a>
+    <nav aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#awards">Awards</a>
+    </nav>
+    <div class="topbar-actions">
+      <a class="btn small" href="cv/CV_Juan_Jose_Gordillo_Cordoba.pdf">CV</a>
+      <button class="theme-toggle" type="button" aria-label="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      </button>
+    </div>
+  </div>
 </header>
 
-<main>
-<section id="about">
-  <h2>About</h2>
-  <p>I study Software Systems Engineering at Universidad Icesi (ABET-accredited program) and Mathematics at Universidad del Valle. My interests lie where mathematics and computer science meet: machine learning, optimization and inverse problems. I am drawn to the theoretical side, generalizing results and improving bounds or algorithmic complexity, and I also want to see models work on real data. I formalize proofs in the Lean proof assistant.</p>
-  <p>I am looking for research experience in these areas and plan to pursue graduate studies abroad.</p>
-</section>
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Cali, Colombia</p>
+        <h1>Juan José<br>Gordillo Córdoba</h1>
+        <p class="lead">Software Systems Engineering student at Universidad Icesi and Mathematics student at Universidad del Valle. I work where mathematics meets computing: machine learning, optimization and inverse problems, with proofs on paper and in Lean, and models tested on real data.</p>
+        <div class="actions">
+          <a class="btn primary" href="cv/CV_Juan_Jose_Gordillo_Cordoba.pdf">Download CV</a>
+          <a class="btn" href="https://github.com/juanjgc0609">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/juan-jose-gordillo-cordoba-99953031b">LinkedIn</a>
+          <a class="btn" href="mailto:juanjgc.0609@gmail.com">Email</a>
+        </div>
+      </div>
+      <dl class="stats">
+        <div><dt>GPA</dt><dd>4.5<span>/5.0</span></dd></div>
+        <div><dt>Course offerings as TA</dt><dd>8</dd></div>
+        <div><dt>Degrees in progress</dt><dd>2</dd></div>
+        <div><dt>Mercury's perihelion</dt><dd>42.98<span>″/century</span></dd></div>
+      </dl>
+    </div>
+  </section>
 
-<section id="education">
-  <h2>Education</h2>
-  <table>
-    <tr><th>Period</th><th>Institution and program</th></tr>
-    <tr><td>2024 - present</td><td><strong>Universidad Icesi</strong>, Cali. B.S. in Software Systems Engineering (official title: Ingeniería de Sistemas), ABET-accredited program. GPA 4.5/5.0. Ernesto de Lima Le Franc Business Scholarship.</td></tr>
-    <tr><td>2026 - present</td><td><strong>Universidad del Valle</strong>, Cali. B.S. in Mathematics. Completed coursework: Calculus I to III, Differential Equations, Linear Algebra, Inferential Statistics.</td></tr>
-  </table>
-</section>
+  <section id="projects" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="chip" aria-pressed="true" data-filter="all">All</button>
+          <button type="button" class="chip" aria-pressed="false" data-filter="ml">Machine learning</button>
+          <button type="button" class="chip" aria-pressed="false" data-filter="math">Mathematics</button>
+          <button type="button" class="chip" aria-pressed="false" data-filter="algo">Algorithms</button>
+          <button type="button" class="chip" aria-pressed="false" data-filter="software">Software</button>
+        </div>
+      </div>
 
-<section id="coursework">
-  <h2>Relevant coursework at Universidad Icesi</h2>
-  <table>
-    <tr><th>Area</th><th>Courses and main topics</th></tr>
-    <tr><td>Mathematics and theory</td><td>Applied Mathematics I to III. Probability Theory and Statistical Inference. Logic and Argumentation. Discrete Mathematics I to III: set theory, graphs and shortest-path algorithms, complexity, number theory, functional programming in Scala, regular expressions, automata, formal grammars, and recurrent neural networks (vanilla RNNs and LSTMs).</td></tr>
-    <tr><td>Machine learning</td><td>Algorithms and Programming III (in practice the first artificial intelligence course): machine learning models and metrics, neural networks and convolutional neural networks.</td></tr>
-    <tr><td>Programming and systems</td><td>Algorithms and Programming I and II (Java, object-oriented programming, unit testing, trees). Computer Architecture (floating-point representation, reverse engineering, cache memory). Operating Systems (Bash, PowerShell, file systems, virtualization).</td></tr>
-    <tr><td>Software engineering</td><td>Software Engineering I to IV (requirements, UML, design patterns, test design, UI and UX in Figma, software architecture). Project Management (Scrum, Jira; team project <a href="https://github.com/usr11/PostCare">PostCare</a>, an application for patient care after surgery with a Python backend and a JavaScript frontend). Integrative Project (capstone with a real client).</td></tr>
-    <tr><td>Data and internet computing</td><td>Data-Intensive Systems I and II (Oracle SQL, PostgreSQL, MongoDB, Cassandra). Internet Computing I and II (TCP and UDP sockets, thread pools, integration testing with Mockito, React; team project <a href="https://github.com/Computacion-2/Backend-TristinaTeam">CuidaPet</a>, a pet care platform backend in Java 21 with Spring Boot, Spring Data JPA, Hibernate, Spring Security, JWT, MapStruct and Oracle, where my part was the REST CRUD for nine of its 23 entities, 45 operations).</td></tr>
-  </table>
-  <h3>Skills</h3>
-  <p><strong>Programming:</strong> Python, Java, SQL, Bash, PowerShell. <strong>Machine learning:</strong> Random Forest, XGBoost, SVM, KNN, logistic regression, K-means, CNNs, RNNs and LSTMs. <strong>Backend and web:</strong> Spring Boot, Spring Data JPA, Hibernate, Spring Security, Django, React. <strong>Databases:</strong> Oracle, PostgreSQL, MongoDB, Cassandra. <strong>Software engineering:</strong> design patterns, software architecture, unit and integration testing, Scrum, Jira, Figma, Git. <strong>Mathematics and notebooks:</strong> Lean, Google Colab, Jupyter. <strong>Languages:</strong> Spanish (native), English (B1).</p>
-</section>
+      <div class="grid">
+        <article class="card featured" data-cat="math">
+          <p class="kind">Scientific computing · Dec 2026</p>
+          <h3>Relativistic precession of Mercury's perihelion</h3>
+          <p>Orbital equation from the Schwarzschild metric, existence and uniqueness, Poincaré–Lindstedt perturbation and numerical integration. Recovers 42.98″ per century, with an interactive simulator of the rosette orbit.</p>
+          <ul class="tags"><li>ODEs</li><li>Perturbation theory</li><li>Python</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/mercury-perihelion-precession">Code</a><span>Team of four</span></p>
+        </article>
 
-<section id="experience">
-  <h2>Teaching and academic experience</h2>
-  <h3>Course Content Developer, Applied Mathematics I to IV</h3>
-  <p class="meta">Universidad Icesi, 2026 - present</p>
-  <p>In collaboration with faculty, I design the notebook format, course content, labs, simulators and assessments for the four Applied Mathematics courses, covering calculus, numerical methods, linear algebra, optimization, inverse problems and dynamical systems. Conceptual videos are in progress.</p>
-  <h3>Teaching Assistant, Mathematics, Logic, Statistics and Artificial Intelligence</h3>
-  <p class="meta">Universidad Icesi, August 2024 - present</p>
-  <p>Eight course offerings across seven subjects: Applied Mathematics I to IV, Logic, Inferential Statistics and Artificial Intelligence. In the artificial intelligence course I grade laboratory reports and final projects against the course rubric and prepare oral-defense questions for each project team.</p>
-</section>
+        <article class="card featured" data-cat="ml">
+          <p class="kind">Machine learning · 2026</p>
+          <h3>Sugarcane yield and quality prediction</h3>
+          <p>Pre-harvest prediction of yield and sucrose for a sugar mill from 21,027 harvests. Test R² 0.59 for yield against 0.31 for linear regression, with 90% conformal prediction intervals.</p>
+          <ul class="tags"><li>XGBoost</li><li>LightGBM</li><li>CatBoost</li><li>Conformal prediction</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/sugarcane-yield-prediction">Code</a></p>
+        </article>
 
-<section id="projects">
-  <h2>Selected projects</h2>
-  <h3>Relativistic Precession of the Perihelion of Mercury</h3>
-  <p class="meta">Differential Equations, Universidad del Valle, December 2026. Team of four.</p>
-  <p>Derivation of the orbital equation with its relativistic correction, local existence and uniqueness (Picard-Lindel&ouml;f), the closed Newtonian orbit, and a Poincar&eacute;-Lindstedt perturbation analysis that removes the secular term and recovers the advance of about 43 arcseconds per century. Includes an interactive simulator comparing the Newtonian ellipse with the relativistic rosette orbit.</p>
-  <h3>Cache Hierarchy and Matrix Multiplication: a Four-Way Factorial Experiment</h3>
-  <p class="meta">Computer Architecture, Universidad Icesi, June 2026. Team of three.</p>
-  <p>Full factorial design (6 x 12 x 3 x 3, five replicates) with four-way ANOVA on two machines: loop order, matrix size against the L1/L2/L3 caches, IEEE 754 data type and MSVC optimization level. Measured performance breaks at the L3 thresholds and a 3.4x slowdown of fp16 relative to fp32.</p>
-  <h3><a href="https://github.com/juanjgc0609/fruit-quality-classifier">Fruit Quality Classifier</a></h3>
-  <p class="meta">Algorithms and Programming III (artificial intelligence), Universidad Icesi. Team of three.</p>
-  <p>Grades fruit images as Premium, Standard or Reject under the Colombian standard NTC 4580 following CRISP-DM; handles severe class imbalance and label noise and compares classical models with a CNN.</p>
-  <h3>Sugarcane Yield Prediction (Ingenio Providencia data)</h3>
-  <p class="meta">Machine learning course laboratory, Universidad Icesi.</p>
-  <p>Regression of cane yield and sucrose content plus classification tasks with Random Forest, XGBoost, logistic regression, KNN and SVM; leakage-safe pipeline and a strategy for missing climate variables. The data is not public.</p>
-  <h3><a href="https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/">Applied Mathematics I to IV: Interactive Course Materials</a></h3>
-  <p class="meta">Universidad Icesi, developed with faculty.</p>
-  <p>Notebooks, labs, simulators and assessments for calculus and differential equations (I); linear algebra, multivariable calculus and optimization (II); numerical linear algebra, inverse problems, regularization and data analysis (III); and differential equations, stability, stiffness and calibration of dynamic models (IV).</p>
-  <h3><a href="https://github.com/Computacion-2/Backend-TristinaTeam">CuidaPet, pet care platform backend</a></h3>
-  <p class="meta">Internet Computing II, Universidad Icesi. Team of three.</p>
-  <p>Java 21, Spring Boot, Spring Data JPA, Hibernate, Spring Security, JWT and Oracle. My part: REST CRUD for 9 of the 23 entities (45 operations), including bookings with a state machine, care requests, notifications, incident reports and reviews.</p>
-  <h3>Smart Grid AMI: software architecture of an advanced metering system</h3>
-  <p class="meta">Software Engineering IV, Universidad Icesi, November 2026. Team of three.</p>
-  <p>Requirements-driven architecture with the Dorfman method, component and deployment design, implementation and deployment. My part: requirement partitioning, per-component requirements matrices, BDD scenarios and CRC cards.</p>
-  <h3>Legal Clinic Management System</h3>
-  <p class="meta">Integrative Project (capstone), Universidad Icesi. Real client: the university's legal clinic.</p>
-  <p>Django system with audit logs, email notifications, scheduled appointment reminders and Excel and PDF reports; bug audits, test plans and sprint tracking in Jira.</p>
-  <h3><a href="https://github.com/usr11/PostCare">PostCare</a></h3>
-  <p class="meta">Project Management, Universidad Icesi. Team project.</p>
-  <p>Application for patient care after surgery, built with Scrum and Jira; Python backend and JavaScript frontend.</p>
-  <h3>Additional course projects</h3>
-  <p>Functional programming in Scala: rational numbers, divide-and-conquer polynomial multiplication and an immutable B-tree (Discrete Mathematics II); a regex-based content moderator and the TuringSentiment sentiment-analysis model (Discrete Mathematics III); tournament and graph structures (Discrete Mathematics I); CineConecta (Data-Intensive Systems II); a crossword web app in Express (Internet Computing I); system administration tools in PowerShell and Bash (Operating Systems).</p>
-  <p>More code: <a href="https://github.com/juanjgc0609">github.com/juanjgc0609</a></p>
-</section>
+        <article class="card" data-cat="math ml">
+          <p class="kind">Optimization</p>
+          <h3>Logistic regression from first principles</h3>
+          <p>Convexity and smoothness proofs for the cross-entropy loss, then three solvers on 129,880 airline surveys: Newton converges in 6 iterations, gradient descent in 2,328. Test AUC 0.909.</p>
+          <ul class="tags"><li>Convex analysis</li><li>Newton's method</li><li>NumPy</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/airline-satisfaction-logistic-regression">Code</a></p>
+        </article>
 
-<section id="awards">
-  <h2>Awards and certifications</h2>
-  <table>
-    <tr><th>Date</th><th>Item</th></tr>
-    <tr><td>April 2025</td><td>3rd place, individual ranking, fifth Día Pi national competition of indefinite integrals, organized by Universidad del Cauca, with students from nine universities.</td></tr>
-    <tr><td>November 2024</td><td>11th place, OMUS 6 (Olimpiadas Matemáticas Universitarias del Suroccidente Colombiano), regional university mathematics olympiad of southwestern Colombia, hosted by Universidad Icesi.</td></tr>
-    <tr><td>August 2026</td><td>Google Cloud Data Analytics Certificate, Google Cloud (five course badges).</td></tr>
-    <tr><td>January 2022</td><td>Misión TIC (Python), Ministry of Information and Communications Technologies of Colombia.</td></tr>
-  </table>
-</section>
+        <article class="card" data-cat="algo">
+          <p class="kind">Algorithms</p>
+          <h3>Fast polynomial multiplication in functional Scala</h3>
+          <p>Exact integer FFT multiplier, 27 times faster than Karatsuba at 16,384 coefficients, alongside divide-and-conquer solvers with their complexity analysis.</p>
+          <ul class="tags"><li>FFT</li><li>Karatsuba</li><li>Scala 3</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/functional-divide-and-conquer-scala">Code</a><span>Team of three</span></p>
+        </article>
 
-<section id="contact">
-  <h2>Contact</h2>
-  <p>Email: <a href="mailto:juanjgc.0609@gmail.com">juanjgc.0609@gmail.com</a></p>
-  <p><a href="https://github.com/juanjgc0609">GitHub</a> | <a href="https://www.linkedin.com/in/juan-jose-gordillo-cordoba-99953031b">LinkedIn</a> | <a href="cv/CV_Juan_Jose_Gordillo_Cordoba.pdf">CV (PDF)</a></p>
-</section>
+        <article class="card" data-cat="ml">
+          <p class="kind">Natural language processing</p>
+          <h3>Short-review sentiment analysis</h3>
+          <p>Dense, recurrent and LSTM networks against a TF-IDF baseline, tuned by cross-validated random search. LSTM test F1 0.827; baseline 0.839.</p>
+          <ul class="tags"><li>TensorFlow</li><li>LSTM</li><li>scikit-learn</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/short-review-sentiment-analysis">Code</a><span>Team of two</span></p>
+        </article>
+
+        <article class="card" data-cat="ml">
+          <p class="kind">Computer vision</p>
+          <h3>Fruit quality classifier</h3>
+          <p>Grades fruit images as Premium, Standard or Reject under the Colombian standard NTC 4580, handling severe class imbalance and label noise; classical models against a CNN.</p>
+          <ul class="tags"><li>CNN</li><li>CRISP-DM</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/fruit-quality-classifier">Code</a><span>Team of three</span></p>
+        </article>
+
+        <article class="card" data-cat="math">
+          <p class="kind">Experimental design · Jun 2026</p>
+          <h3>Cache hierarchy and matrix multiplication</h3>
+          <p>Full 6 × 12 × 3 × 3 factorial experiment with four-way ANOVA on two machines: performance breaks at the L3 thresholds and fp16 runs 3.4× slower than fp32.</p>
+          <ul class="tags"><li>ANOVA</li><li>IEEE 754</li><li>MSVC</li></ul>
+          <p class="links"><span>Team of three</span></p>
+        </article>
+
+        <article class="card" data-cat="math">
+          <p class="kind">Teaching materials</p>
+          <h3>Applied Mathematics I–IV</h3>
+          <p>Notebooks, labs, simulators and assessments for calculus and differential equations, linear algebra and optimization, inverse problems and regularization, and dynamical systems.</p>
+          <ul class="tags"><li>Jupyter</li><li>Numerical methods</li></ul>
+          <p class="links"><a href="https://juanjgc0609.github.io/matematicas-aplicadas-i-iv/">Site</a></p>
+        </article>
+
+        <article class="card" data-cat="software">
+          <p class="kind">Distributed systems · Nov 2026</p>
+          <h3>Smart Grid AMI</h3>
+          <p>Advanced metering system as a monolith and as distributed services with Broker, Observer and Master-Worker. My part: requirement partitioning, requirements matrices, BDD scenarios and CRC cards.</p>
+          <ul class="tags"><li>Java</li><li>ZeroC ICE</li><li>PostgreSQL</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/smart-grid-ami">Code</a><span>Team of three</span></p>
+        </article>
+
+        <article class="card" data-cat="software">
+          <p class="kind">Backend</p>
+          <h3>CuidaPet</h3>
+          <p>Pet care platform. My part: REST CRUD for 9 of its 23 entities (45 operations), including bookings with a state machine, care requests, notifications and reviews.</p>
+          <ul class="tags"><li>Spring Boot</li><li>Spring Security</li><li>Oracle</li></ul>
+          <p class="links"><a href="https://github.com/Computacion-2/Backend-TristinaTeam">Code</a><span>Team of three</span></p>
+        </article>
+
+        <article class="card" data-cat="software">
+          <p class="kind">Distributed systems</p>
+          <h3>ApexStore payments</h3>
+          <p>Distributed payment processing for an online store: payment strategies, idempotent requests, a circuit breaker and reconciliation, checked by an 18-scenario demo.</p>
+          <ul class="tags"><li>Java</li><li>ZeroC ICE</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/apexstore-payments-ice">Code</a></p>
+        </article>
+
+        <article class="card" data-cat="algo">
+          <p class="kind">Formal languages</p>
+          <h3>Content moderator</h3>
+          <p>Social media moderation pipeline built on regular expressions, finite automata, transducers and a context-free grammar, with a Streamlit interface.</p>
+          <ul class="tags"><li>Automata</li><li>Python</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/formal-language-content-moderator">Code</a><span>Team of three</span></p>
+        </article>
+
+        <article class="card" data-cat="algo">
+          <p class="kind">Data structures</p>
+          <h3>Functional B-tree index</h3>
+          <p>Purely functional B-tree indexing the Netflix titles dataset by numeric and text keys, with insertion and search times measured against O(log n).</p>
+          <ul class="tags"><li>Scala</li><li>B-tree</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/functional-btree-netflix-index">Code</a><span>Team of three</span></p>
+        </article>
+
+        <article class="card" data-cat="software">
+          <p class="kind">Health</p>
+          <h3>PostCare</h3>
+          <p>Post-operative follow-up: patients report symptoms through a chat and the clinical team works from a risk-ranked triage board. Built with Scrum and Jira.</p>
+          <ul class="tags"><li>Python</li><li>React</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/postcare">Code</a><span>Team project</span></p>
+        </article>
+
+        <article class="card" data-cat="software">
+          <p class="kind">Capstone</p>
+          <h3>Legal clinic management system</h3>
+          <p>System for a university legal clinic with audit logs, email notifications, scheduled reminders and Excel and PDF reports, plus test plans and sprints in Jira.</p>
+          <ul class="tags"><li>Django</li><li>Jira</li></ul>
+          <p class="links"><span>Real client</span></p>
+        </article>
+
+        <article class="card" data-cat="algo">
+          <p class="kind">Graphs · Game</p>
+          <h3>Haunted house escape</h3>
+          <p>JavaFX game on a weighted graph of rooms, with shortest paths, safe-room search and ghosts that move on their own threads.</p>
+          <ul class="tags"><li>Java</li><li>Graphs</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/haunted-house-graph-game">Code</a><span>Team of three</span></p>
+        </article>
+
+        <article class="card" data-cat="algo">
+          <p class="kind">Data structures</p>
+          <h3>Champions tournament manager</h3>
+          <p>Tournament manager on a hash table, priority queue, queue and stack written from scratch, with undo of match results.</p>
+          <ul class="tags"><li>Java</li><li>JUnit</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/champions-tournament-structures">Code</a><span>Team of three</span></p>
+        </article>
+
+        <article class="card" data-cat="software">
+          <p class="kind">Networking</p>
+          <h3>TiendaTech socket store</h3>
+          <p>Multi-threaded TCP store with atomic purchases, filtered deserialization and integration tests that start a real server.</p>
+          <ul class="tags"><li>Java</li><li>Sockets</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/tiendatech-socket-store">Code</a></p>
+        </article>
+
+        <article class="card" data-cat="software">
+          <p class="kind">Systems administration</p>
+          <h3>Data center administration tools</h3>
+          <p>Matching Bash and PowerShell tools for logins, disks, largest files, memory and catalogued USB backups, tested on both shells.</p>
+          <ul class="tags"><li>PowerShell</li><li>Bash</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/datacenter-admin-tools">Code</a><span>Team of two</span></p>
+        </article>
+
+        <article class="card" data-cat="software">
+          <p class="kind">Web</p>
+          <h3>Express crossword</h3>
+          <p>Crossword game whose server builds the puzzle and checks the answers, with a plain HTML, CSS and JavaScript client.</p>
+          <ul class="tags"><li>Node.js</li><li>Express</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/express-crossword">Code</a></p>
+        </article>
+
+        <article class="card" data-cat="software">
+          <p class="kind">Writing · Web</p>
+          <h3>Responsible generative AI in software engineering</h3>
+          <p>Essay published as a single-page site on teaching with generative AI without losing core skills: critical use of the tools and mandatory human review of generated code.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+          <p class="links"><a href="https://github.com/juanjgc0609/responsible-genai-software-engineering">Code</a></p>
+        </article>
+      </div>
+      <p class="empty" hidden>No projects in this category.</p>
+    </div>
+  </section>
+
+  <section id="experience" class="section alt">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li>
+          <span class="when">2026 – present</span>
+          <h3>Course Content Developer, Applied Mathematics I–IV</h3>
+          <p class="where">Universidad Icesi</p>
+          <p>With faculty, I design the notebooks, labs, simulators and assessments of four courses, from calculus to inverse problems and dynamical systems.</p>
+        </li>
+        <li>
+          <span class="when">Aug 2024 – present</span>
+          <h3>Teaching Assistant</h3>
+          <p class="where">Universidad Icesi</p>
+          <p>Eight offerings across Applied Mathematics I–IV, Logic, Inferential Statistics and Artificial Intelligence. In Artificial Intelligence I grade projects and prepare oral-defense questions.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <div class="wrap two-col">
+      <div>
+        <h2>Education</h2>
+        <div class="edu">
+          <h3>Universidad Icesi</h3>
+          <p>B.S. Software Systems Engineering, ABET-accredited · 2024 – present</p>
+          <p class="muted">GPA 4.5 / 5.0 · Ernesto de Lima Le Franc Business Scholarship</p>
+        </div>
+        <div class="edu">
+          <h3>Universidad del Valle</h3>
+          <p>B.S. Mathematics · 2026 – present</p>
+          <p class="muted">Calculus I–III, Linear Algebra, Differential Equations, Inferential Statistics</p>
+        </div>
+      </div>
+      <div>
+        <h2>Skills</h2>
+        <dl class="skills">
+          <div><dt>Programming</dt><dd>Python, Java, Scala, SQL, JavaScript, Bash, PowerShell</dd></div>
+          <div><dt>Machine learning</dt><dd>scikit-learn, XGBoost, TensorFlow, CNNs, LSTMs</dd></div>
+          <div><dt>Software</dt><dd>Spring Boot, Django, React, ZeroC ICE, Git, Jira</dd></div>
+          <div><dt>Databases</dt><dd>PostgreSQL, Oracle, MongoDB, Cassandra</dd></div>
+          <div><dt>Mathematics</dt><dd>Lean, experimental design, ANOVA</dd></div>
+          <div><dt>Languages</dt><dd>Spanish (native), English (B1)</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="awards" class="section alt">
+    <div class="wrap">
+      <h2>Awards and certifications</h2>
+      <ul class="awards">
+        <li><span class="when">Apr 2025</span><p><strong>3rd place</strong>, Día Pi national competition of indefinite integrals, Universidad del Cauca, with students from nine universities.</p></li>
+        <li><span class="when">Nov 2024</span><p><strong>11th place</strong>, OMUS 6, regional university mathematics olympiad of southwestern Colombia.</p></li>
+        <li><span class="when">Aug 2026</span><p><strong>Google Cloud Data Analytics Certificate</strong>, Google Cloud.</p></li>
+        <li><span class="when">Jan 2022</span><p><strong>Misión TIC (Python)</strong>, Ministry of ICT of Colombia.</p></li>
+      </ul>
+    </div>
+  </section>
 </main>
 
-<footer>
-  <p>Last updated: December 2026</p>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p><a href="mailto:juanjgc.0609@gmail.com">juanjgc.0609@gmail.com</a> · <a href="https://github.com/juanjgc0609">GitHub</a> · <a href="https://www.linkedin.com/in/juan-jose-gordillo-cordoba-99953031b">LinkedIn</a></p>
+    <p class="muted">Updated December 2026</p>
+  </div>
 </footer>
 </body>
 </html>
