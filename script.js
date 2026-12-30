@@ -58,18 +58,5 @@
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
     sections.forEach(function (s) { if (s) observer.observe(s); });
-
-    var reveal = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("in");
-          reveal.unobserve(entry.target);
-        }
-      });
-    }, { rootMargin: "0px 0px -8% 0px" });
-    document.querySelectorAll(".card, .timeline li, .awards li, .edu").forEach(function (el) {
-      el.classList.add("reveal");
-      reveal.observe(el);
-    });
   }
 })();
